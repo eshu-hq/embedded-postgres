@@ -1,3 +1,5 @@
+> **Eshu-HQ Fork Notice:** This repository (`eshu-hq/embedded-postgres`) is a maintained fork of [`fergusstrange/embedded-postgres`](https://github.com/fergusstrange/embedded-postgres) pinned by Eshu tests (replacing `lib/pq` with `pgx/v5` stdlib and tracking Go toolchain and PostgreSQL 18.3+ support). The upstream Go module path is intentionally preserved.
+
 <p align="center">
     <img src="https://raw.githubusercontent.com/fergusstrange/embedded-postgres/master/gopher.png" width="150">
 </p>
